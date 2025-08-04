@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_global_footers",
+  "info": {
+    "displayName": "footer",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "headline": {
+      "type": "string"
+    },
+    "Content": {
+      "type": "text"
+    },
+    "copy": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    }
+  }
+}
